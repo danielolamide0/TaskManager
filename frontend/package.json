@@ -4,8 +4,8 @@
   "description": "Frontend for HMCTS Task Management System",
   "type": "module",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && tsc && vite build",
+    "dev": "vite",
+    "build": "tsc && vite build",
     "preview": "vite preview",
     "test": "vitest",
     "test:ui": "vitest --ui",
@@ -36,4 +36,4 @@
     "@testing-library/user-event": "^14.5.1",
     "jsdom": "^23.0.1"
   }
-}
+} 
